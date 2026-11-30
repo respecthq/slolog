@@ -27,6 +27,7 @@ pv:
   title: 'スマスロ ゲッターマウス ブラザーズ最速解説動画【前編】｜A PROJECTチャンネル'
   channel: 'A PROJECTチャンネル（ユニバーサル公式YouTube）'
 watch:
+  - https://p.hisshobon.jp/machine/4873
   - https://www.p-world.co.jp/machine/database/10612
 ---
 
