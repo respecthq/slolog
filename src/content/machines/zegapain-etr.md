@@ -1,7 +1,7 @@
 ---
 name: スマスロゼーガペインETR
 maker: '山佐ネクスト'
-ceiling: ''
+ceiling: 'ボーナス・AT間831G+α（設定変更後599G+α） → CZ（成功濃厚）／CZ間最大400G+α（設定変更後最大200G+α） → CZ'
 junzo: 'ボーナス 約7.0枚/G（全3種共通）／AT 約0.7枚/G／上位AT 約7.0枚/G'
 zone: ''
 payout: '97.5%〜112.5%'
@@ -25,6 +25,15 @@ pv:
   youtube: 'HgCT7SNaTUs'
   title: '【スマスロゼーガペインETR】 ティザーPV'
   channel: '山佐 公式YouTube（山佐PR情報局）'
+ceilingCheck:
+  urls:
+    - https://p-gabu.jp/guideworks/machinecontents/detail/7220
+    - https://p.hisshobon.jp/machine/4820/1/4
+    - https://www.p-world.co.jp/machine/database/10555
+  date: 2026-12-07
+  note: 'G数・設定変更後・当たるもの（CZ／成功濃厚の CZ）は 3 か所で一致。CZ 失敗 7 回（設定変更後 5 回）で次の CZ が上位に、はパチガブと P-WORLD に書かれているが恩恵の中身なので書かない。必勝本だけの「ハル決戦敗北後は200G+α」も書かない'
+updated: '2026-12-08'
+updateNote: '天井を追加'
 ---
 
 ## メーカーの発表
