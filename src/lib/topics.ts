@@ -7,9 +7,9 @@
 export type Topic = {slug: string; image: string; text: string};
 
 export const topics: Topic[] = [
+  // ライザのアトリエ：北電子の監修 OK（2026-12-08・導入日を 1/12 に直す条件つき）
+  {slug: 'ryza-atelier', image: 'images/topics/ryza-atelier.png', text: '導入時期とPVを掲載'},
   {slug: 'bancho-banduke', image: 'images/topics/bancho-banduke.png', text: '設定別のスペック・天井・PVを掲載'},
   {slug: 'vivy', image: 'images/topics/vivy.png', text: '機械割・天井・リール配列を掲載'},
   {slug: 'myjuggler6', image: 'images/topics/myjuggler6.png', text: '設定別のボーナス確率・リール配列。専用カウンターに対応'},
-  // ライザのアトリエは北電子の監修（約3営業日）が済んでから足す（先方の条件。2026-10-30 時点で監修待ち）
-  // {slug: 'ryza-atelier', image: 'images/topics/ryza-atelier.png', text: '導入時期とPVを掲載'},
 ];
