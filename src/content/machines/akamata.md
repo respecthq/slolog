@@ -1,7 +1,7 @@
 ---
 name: L アカマター
 maker: 'オーイズミ'
-ceiling: ''
+ceiling: '通常時999G+α（設定変更後649G+α） → ボーナス'
 junzo: '約6.0枚/G（疑似ボーナス）'
 zone: ''
 released: 2026-12-07
@@ -27,6 +27,15 @@ pv:
   youtube: 'rUpA5WV73tU'
   title: 'Lアカマター　プロモーションムービー'
   channel: 'オーイズミ 公式YouTube'
+ceilingCheck:
+  urls:
+    - https://p-gabu.jp/guideworks/machinecontents/detail/7183
+    - https://p.hisshobon.jp/machine/4846/1/13
+    - https://www.p-world.co.jp/machine/database/10561
+  date: 2026-12-14
+  note: '999G とボーナス当選はパチガブ（最大999G消化でボーナス）と必勝本（最大999G+α・恩恵ボーナス）で一致。設定変更後 649G+α は必勝本と P-WORLD（天井G数が649Gに短縮）で一致。P-WORLD はモード別（996G・999G・350G・128G）の書き方なので 999G の数え方は合わせていない。モード・仮天井 350G・チェリーの規定回数天井は書かない'
+updated: '2026-12-14'
+updateNote: '天井を追加'
 ---
 
 ## メーカーの発表
