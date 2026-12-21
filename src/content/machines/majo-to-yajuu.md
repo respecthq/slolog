@@ -1,7 +1,7 @@
 ---
 name: スマスロ 魔女と野獣
 maker: 'オレンジ'
-ceiling: ''
+ceiling: 'CZ間600G＋α（設定変更後・ST駆け抜け後400G＋α） → CZ当選／ST間 液晶999G（設定変更後・ST駆け抜け後666G） → ST当選'
 junzo: '約9枚/G（BONUS）'
 zone: ''
 payout: '97.9%〜113.7%'
@@ -29,6 +29,15 @@ pv:
   youtube: 'UcNfTHkTyfs'
   title: '【スロット | 本編PV】スマスロ 魔女と野獣《藤商事公式》'
   channel: '藤商事 公式YouTube'
+ceilingCheck:
+  urls:
+    - https://p-gabu.jp/guideworks/machinecontents/detail/7128
+    - https://p.hisshobon.jp/machine/4857/1/4
+    - https://www.p-world.co.jp/machine/database/10591
+  date: 2026-12-21
+  note: '600G＋α・999G は3か所で一致。設定変更後と ST 駆け抜け後の400G＋α・666G は必勝本と P-WORLD の2か所（パチガブは記載なし）。必勝本は999G を「初当たり当選」と書いている。モード別の天井は書かない'
+updated: '2026-12-21'
+updateNote: '天井を追加'
 ---
 
 ## メーカーの発表

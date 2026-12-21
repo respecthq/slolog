@@ -1,7 +1,7 @@
 ---
 name: Lブルーリフレクション帝
 maker: 'オリンピア'
-ceiling: ''
+ceiling: 'CZ間300G＋α（設定変更後200G＋α） → CZ当選／CZ6連続スルー（設定変更後4連続スルー） → 次のCZが成功濃厚'
 junzo: '4.0枚/G（上位AT 7.5枚/G）'
 zone: ''
 released: 2026-12-21
@@ -29,8 +29,15 @@ pv:
   youtube: 'zrQWIZA3MQc'
   title: '[予告]Lブルーリフレクション帝'
   channel: 'キュインちゃんねる@HEIWA（平和公式YouTube）'
-updated: '2026-11-16'
-updateNote: '公式 PV を追加'
+updated: '2026-12-21'
+updateNote: '天井を追加'
+ceilingCheck:
+  urls:
+    - https://p-gabu.jp/guideworks/machinecontents/detail/7197
+    - https://p.hisshobon.jp/machine/4856/1/4
+    - https://www.p-world.co.jp/machine/database/10593
+  date: 2026-12-21
+  note: '300G＋α・6連続スルー・設定変更後4連続スルーは3か所で一致。設定変更後200G＋αは必勝本と P-WORLD の2か所（パチガブは記載なし）。スルー後の次の CZ は、必勝本「成功濃厚」・P-WORLD「7回目の CZ で AT に当選」'
 ---
 
 ## メーカーの発表
