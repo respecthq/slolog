@@ -107,11 +107,15 @@ function machinesIn(title) {
 
 
 // ---- メーカー公式 YouTube ----
+const wrongChannels = [];
 async function readChannel(c) {
   try {
     const res = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${c.id}`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const xml = await res.text();
+    // 登録した名前と、実際の持ち主の名前が違えば知らせる（2026-12-28：6社の番号が、別のチャンネルのものだった）
+    const owner = unesc((xml.match(/<author>\s*<name>([\s\S]*?)<\/name>/) ?? [])[1] ?? '').normalize('NFKC').replace(/\s+/g, ' ').trim();
+    if (owner && owner !== c.channel.normalize('NFKC').replace(/\s+/g, ' ').trim()) wrongChannels.push(`${c.maker}（登録「${c.channel}」→ 実際「${owner}」 ${c.id}）`);
     return [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map(([, e]) => ({
       c, title: unesc((e.match(/<title>([\s\S]*?)<\/title>/) ?? [])[1] ?? ''),
       link: (e.match(/<link rel="alternate" href="([^"]+)"/) ?? [])[1] ?? '',
@@ -151,7 +155,9 @@ async function readSchedule([src, url]) {
         date = `${y}-${String(mo).padStart(2, '0')}-${String(+m[2]).padStart(2, '0')}`; slot = false; continue;
       }
       if (/^●?\s*近日(?:予定|導入)/.test(x)) { date = '近日'; slot = false; continue; }
+      if (x.length < 20 && /^●?\s*\d{1,2}月(?:上旬|中旬|下旬)?\s*(?:導入|予定)/.test(x)) { date = '日付未定'; slot = false; continue; }   // 「3月上旬導入」「3月導入（日付未定）」の見出し（2026-12-28：機種名と読み違えていた）
       if (/^検定通過済み/.test(x)) { date = '検定通過済み'; slot = false; continue; }
+      if (/^市場展望/.test(x) && out.some((e) => e.date === '検定通過済み')) break;   // このあとはコラムの文（先頭の目次にも同じ語があるので、機種を読んだあとだけ止まる）
       if (/^・?パチスロ$/.test(x)) { slot = true; continue; }
       if (/^・?パチンコ$/.test(x)) { slot = false; continue; }
       if (!date || !slot) continue;
@@ -276,6 +282,7 @@ for (const e of sched) {
 
 const stamp = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
 console.log(`【${stamp}】業界紙 ${items.length} 件・メーカー公式 YouTube ${CHANNELS.length - ytFailed.length}/${CHANNELS.length} チャンネル（動画 ${videos.length} 本）・スケジュール ${sched.length} 件を確認${firstRun ? '（初回：今ある記事を既読にしただけ）' : ''}`);
+for (const f of wrongChannels) console.log(`  ★ 公式チャンネルの番号が違うかもしれない（scripts/maker-channels.json を直す）：${f}`);
 for (const a of added) console.log(`  🆕 候補に追加：${a.name}（${a.stage}）\n     ${a.newsSource}`);
 for (const f of followed) console.log(`  ➕ 候補の続報：${f}`);
 for (const f of lpFollowed) console.log(`  ・LP の機種の記事：${f}`);

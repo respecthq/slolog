@@ -21,8 +21,9 @@ specNote: '※独自調査値'
 watchKeyword: ライザのアトリエ
 watch:
   - https://p-gabu.jp/guideworks/machinecontents/detail/7191
-updated: 2026-12-10
-updateNote: 設定別スペック・天井・ゲーム性・モード別期待度を追加
+  - https://www.p-world.co.jp/machine/database/10572
+updated: '2026-12-31'
+updateNote: '公式 PV を本編に入れかえ'
 image:
   src: images/machines/ryza-atelier-kyoutai.png
   alt: パチスロ ライザのアトリエ 常闇の女王と秘密の隠れ家 の筐体
@@ -32,8 +33,8 @@ reels:
   src: images/machines/ryza-atelier-reel.png
   credit: ©コーエーテクモゲームス All rights reserved.　©KITA DENSHI
 pv:
-  youtube: '3Q9IZRmZ4zE'
-  title: 'ライザのアトリエ～常闇の女王と秘密の隠れ家～　ティザーPV'
+  youtube: '6HOXZ21aj9M'
+  title: 'ライザのアトリエ～常闇の女王と秘密の隠れ家～　プロモーションムービー'
   channel: '北電子 公式YouTube'
 ---
 

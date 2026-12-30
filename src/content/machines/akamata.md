@@ -15,6 +15,7 @@ source: https://www.oizumi.co.jp/machine/akamater/
 newsSource: https://web-greenbelt.jp/post-118527/
 payout: '97.2%〜112.5%'
 bonus: '1/111.7〜（設定1〜）'
+bonusLabel: 'ボーナス合成確率'
 bonusPayout: 'SUPER BIG BONUS 約300枚（50G）／BIG BONUS 約210枚（35G）／REGULAR BONUS 約90枚（15G）'
 fetched: 2026-10-05
 added: 2026-10-05

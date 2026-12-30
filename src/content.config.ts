@@ -3,6 +3,7 @@ import { glob } from 'astro/loaders';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { counterRolesSchema, counterV2Schema } from './lib/counter-schema';
+import { BONUS_LABELS, needsBonusLabel } from './lib/spec';
 
 // 2026-10-04〜 リール配列（メーカーの素材サイトの画像を加工せずに縮小だけして置く）。LP だけに出し、アプリへは送らない（spec.ts に入れない）
 const localImage = (label: string) => z.string().regex(/^images\/[\p{L}\p{N}_./ -]+\.(?:png|jpe?g|webp|avif)$/iu, `${label}は images/ から始まるローカル画像パスを指定してください`)
@@ -140,7 +141,8 @@ const machines = defineCollection({
     modelNameSource: z.coerce.string().default(''), // 型式名を確認したページ（検定公示を転記している媒体のURL。ページには出さない）
     kenteiNo: z.coerce.string().default(''), // 検定番号（公示の識別子。ページには出さない・照合用）
     // 設定別スペック（メーカー公式が公表している場合のみ）。範囲で持つ：設定1〜6
-    bonus: z.coerce.string().default(''),  // ボーナス合成確率（例 1/163.8〜1/114.6）
+    bonus: z.coerce.string().default(''),  // 確率の範囲（例 1/163.8〜1/114.6）。何の確率かは次の bonusLabel に書く
+    bonusLabel: z.enum(BONUS_LABELS).optional(), // 2026-12-30〜 bonus が何の確率か（基本スペックの見出しになる。省略＝ボーナス合成確率）。AT 機は必ず書く
     payout: z.coerce.string().default(''), // 出玉率＝機械割（例 97.0%〜109.4%）
     // 天井まわり（どのメーカーも非公表。法人2媒体で一致を確認したものだけ載せる）
     ceilingBonus: z.coerce.string().default(''),  // 天井恩恵
@@ -213,6 +215,13 @@ const machines = defineCollection({
     // 攻略・解析メディアを出典にしない（詳細は SOURCES.md）
     message: '攻略・解析メディアは出典にできません。メーカー公表（公式サイト・公式リリース・公式SNS/動画・メディア登録で提供された資料）を出典にしてください',
     path: ['source'],
+  }).refine((d) => !needsBonusLabel(d) || !!d.bonusLabel, {
+    // 2026-12-30〜 AT 機の AT確率・初当たり確率が「ボーナス合成確率」と出ていた（ダブルチェックの指摘）。発表元の言い方を見て選ぶ
+    message: `AT 機の bonus には、何の確率か（bonusLabel）を書いてください：${BONUS_LABELS.join('／')}`,
+    path: ['bonusLabel'],
+  }).refine((d) => !/AT|初当|確率|合成|合算/.test(d.bonus), {
+    message: 'bonus は数字の範囲だけにしてください。「AT 確率」「初当たり」などの名前は bonusLabel に書きます',
+    path: ['bonus'],
   }),
 });
 

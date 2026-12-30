@@ -1,6 +1,6 @@
 ---
 name: LBアカギ
-maker: 'ネオス'
+maker: 'ボーダー'
 ceiling: ''
 junzo: ''
 zone: ''
@@ -27,6 +27,9 @@ pv:
   channel: 'ボーダー【公式】'
 watch:
   - https://p.hisshobon.jp/machine/4867
+  - https://www.p-world.co.jp/machine/database/10603
+updated: '2026-12-31'
+updateNote: 'メーカー欄を直した'
 ---
 
 ## メーカーの発表

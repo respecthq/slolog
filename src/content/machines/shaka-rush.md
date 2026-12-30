@@ -11,9 +11,9 @@ gen: 'スマスロ'
 modelName: 'L／シャカラッシュAE'
 modelNameSource: https://www.p-world.co.jp/machine/database/10587
 kenteiNo: '6S0423'
-source: https://www.yugitsushin.jp/news/%e4%bb%8f%e9%99%80%e9%99%8d%e8%87%a8%ef%bc%81%e3%80%8c%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%ad-%e3%82%b7%e3%83%a3%e3%82%ab%e3%83%a9%e3%83%83%e3%82%b7%e3%83%a5%e3%80%8d/
+source: 'https://www.universal-777.co.jp/news/20261013002545/'
 newsSource: https://www.yugitsushin.jp/news/%e4%bb%8f%e9%99%80%e9%99%8d%e8%87%a8%ef%bc%81%e3%80%8c%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%ad-%e3%82%b7%e3%83%a3%e3%82%ab%e3%83%a9%e3%83%83%e3%82%b7%e3%83%a5%e3%80%8d/
-fetched: 2026-10-19
+fetched: '2026-12-30'
 added: 2026-10-19
 draft: false
 watchKeyword: シャカラッシュ
@@ -21,13 +21,15 @@ pv:
   youtube: 'QQnaMM-1i_I'
   title: '「スマスロ シャカラッシュ」PV'
   channel: 'ユニバチャンネル（ユニバーサル公式YouTube）'
-updated: '2026-11-16'
-updateNote: '公式 PV を追加'
+updated: '2026-12-31'
+updateNote: '出典を公式の発売リリースに変更'
+watch:
+  - https://maruhon-kogyo.co.jp/product/s-2026
 ---
 
 ## メーカーの発表
 
-- 発表：ユニバーサルエンターテインメント（2026年10月15日の業界紙記事）。製造はマルホン工業
+- 発表：ユニバーサルエンターテインメント（2026年10月13日）。製造はマルホン工業
 - 導入開始：2027年1月25日
 
 ## ゲーム性

@@ -4,7 +4,8 @@ maker: '岡崎産業'
 ceiling: ''
 junzo: ''
 zone: ''
-bonus: '1/284.4〜1/225.8（初当たり・設定1〜6）'
+bonus: '1/284.4〜1/225.8'
+bonusLabel: '初当たり確率'
 payout: '97.6%〜114.9%'
 bonusPayout: 'BB 平均獲得 約312枚／RB 約96枚'
 released: 2027-03-01
@@ -27,6 +28,8 @@ pv:
   youtube: '_JbU9DOCCDU'
   title: '【Ｌキングガルフ】PV'
   channel: '岡崎産業チャンネル'
+updated: '2026-12-31'
+updateNote: '確率の見出しを直した'
 ---
 
 ## メーカーの発表

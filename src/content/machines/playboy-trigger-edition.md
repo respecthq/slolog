@@ -12,6 +12,7 @@ type: 'ノーマル（ボーナストリガー）'
 gen: 'スマスロ'
 modelName: 'LBパチスロプレイボーイ2NE01G'
 modelNameSource: https://www.yugitsushin.jp/news/%ef%bd%9e%e5%a4%a7%e4%ba%ba%e3%82%92%e8%aa%98%e3%81%86%e3%80%81%e8%87%b3%e9%ab%98%e3%81%ae%e9%81%8a%e3%81%b3%ef%bd%9e%e3%80%8c%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%ad%e3%83%97%e3%83%ac%e3%82%a4%e3%83%9c/
+kenteiNo: '630788'
 source: https://yamasa-next.co.jp/slot/pbte/
 specSource: https://yamasa-next.co.jp/slot/pbte/
 newsSource: 'https://www.yugitsushin.jp/news/%ef%bd%9e%e5%a4%a7%e4%ba%ba%e3%82%92%e8%aa%98%e3%81%86%e3%80%81%e8%87%b3%e9%ab%98%e3%81%ae%e9%81%8a%e3%81%b3%ef%bd%9e%e3%80%8c%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%ad%e3%83%97%e3%83%ac%e3%82%a4%e3%83%9c/'

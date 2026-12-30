@@ -25,6 +25,13 @@ counter: # 機種専用の小役カウンタ（設定判別）：unchecked 未�
   note: '設定ごとの PBB・BB・RB 確率はメーカーが公表。判別ツールはまだ無い（導入前）。カウンタは別の提案で判断する'
 watch:
   - https://www.p-world.co.jp/machine/database/10624
+pv:
+  youtube: 'sNbN05BlZ2E'
+  title: '「スマート沖スロ デカハナ」 プロモーションムービー'
+  channel: 'パイオニアちゃんねる（パイオニア公式YouTube）'
+kenteiNo: '631073'
+updated: '2026-12-31'
+updateNote: '公式 PV を追加'
 ---
 
 ## メーカーの発表

@@ -1,6 +1,6 @@
 ---
 name: LBデジスロ
-maker: 'ベルコ販売'
+maker: 'ベルコ'
 ceiling: ''
 junzo: ''
 zone: ''
@@ -10,10 +10,10 @@ bonus: '1/172.5〜1/145.6'
 type: 'ノーマル（ボーナストリガー）'
 gen: 'スマスロ'
 modelName: 'LBデジスロSH2'
-modelNameSource: https://yugi-nippon.com/pachinko-new-machine/post-81692/
-source: https://www.youtube.com/watch?v=U4WdxpF8PME
+modelNameSource: 'https://www.p-world.co.jp/machine/database/10608'
+source: 'https://www.s-bellco.co.jp/products/slot/lbdigislo/'
 newsSource: 'https://yugi-nippon.com/pachinko-new-machine/post-81692/'
-fetched: 2026-11-17
+fetched: '2026-12-30'
 added: 2026-11-17
 draft: false
 watchKeyword: デジスロ
@@ -27,13 +27,17 @@ pv:
   channel: 'ベルコ株式会社（ベルコ公式YouTube）'
 watch:
   - https://p.hisshobon.jp/machine/4871
+  - https://www.p-world.co.jp/machine/database/10608
+kenteiNo: '630975'
+updated: '2026-12-31'
+updateNote: '出典を公式の機種ページに変更・メーカー欄を直した'
 ---
 
 ## メーカーの発表
 
 - 発表：ベルコ（2026年11月13日）
 - 製造：ベルコ販売
-- 導入開始：2027年2月8日（ベルコの発表は「2027年2月より」）
+- 導入開始：2027年2月8日
 - ゲーム性：デジタルがそろえばボーナスの「デジスロ」シリーズ最新作。BT（ボーナストリガー）機
 - ビッグボーナスは最大149枚。終了後は「チャンスタイム（BT）」に入り、ボーナス確率が約1/8に上がる。ボーナスのループ率は50%
 - BT の期待枚数は約383枚（初当りのビッグ149枚を含む）
@@ -41,7 +45,7 @@ watch:
 
 ## 公表スペック
 
-業界紙「遊技日本」の発表記事（2026年11月13日）に載っている値です。
+メーカーが公開した値です（ベルコの機種ページによる）。
 
 | 設定 | BIG | REG | 合算 |
 |---:|---:|---:|---:|
@@ -52,4 +56,4 @@ watch:
 | 5 | 1/303.4 | 1/303.4 | 1/151.7 |
 | 6 | 1/291.3 | 1/291.3 | 1/145.6 |
 
-- 出玉率：メーカーの公表なし（2026年11月17日時点）
+- 出玉率：メーカーの公表なし（2026年12月30日時点）

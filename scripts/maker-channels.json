@@ -1,5 +1,5 @@
 {
- "note": "メーカー公式 YouTube（news-watch.mjs が新着動画の RSS を見る）。足すときは channel_id（UC…）を調べて1行足す。2026-11-17 作成：LP の公式 PV から 23・YouTube 検索から 4（最近の動画で本物か確かめた）。ホール・ライター・原作側のチャンネルは入れない",
+ "note": "メーカー公式 YouTube（news-watch.mjs が新着動画の RSS を見る）。足すときは channel_id（UC…）を調べて1行足す。2026-11-17 作成：LP の公式 PV から 23・YouTube 検索から 4（最近の動画で本物か確かめた）。ホール・ライター・原作側のチャンネルは入れない。id は、チャンネルのページの <link rel=\"canonical\"> の UC… を使う（ページの中の最初の channelId は、関連チャンネルの番号のことがある。2026-12-28 に SANKYO・SANYO・コナミ・サミー・ニューギン・大都の6社の番号を直した）",
  "channels": [
   {
    "maker": "DAXEL",
@@ -10,13 +10,13 @@
   {
    "maker": "SANKYO",
    "channel": "SANKYOFEVERTV",
-   "id": "UCP4jA-DUfpu0Cud4gp--Ung",
+   "id": "UCBjzjXiO4ue1R9DyKp1RXRA",
    "url": "https://www.youtube.com/@SANKYOFEVERTV"
   },
   {
    "maker": "SANYO",
    "channel": "【公式】SANYOチャンネル",
-   "id": "UCVXBHcBhD0pT0ls5NJEvLUA",
+   "id": "UCex9UT-uTPs734gEZLf0I1g",
    "url": "https://www.youtube.com/@sanyoofficial"
   },
   {
@@ -27,7 +27,7 @@
   },
   {
    "maker": "オーイズミ",
-   "channel": "株式会社オーイズミ",
+   "channel": "OIZUMIちゃんねる",
    "id": "UCDUpSyKUzKr7vfCCzLGQOUA",
    "url": "https://www.youtube.com/@%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AA%E3%83%BC%E3%82%A4%E3%82%BA%E3%83%9F"
   },
@@ -40,13 +40,13 @@
   {
    "maker": "コナミアミューズメント",
    "channel": "コナミアミューズメント パチンコ・パチスロch",
-   "id": "UCWSPqhLRvqjC-vLYA5_n4LQ",
+   "id": "UCmDHNDPbzPhhZ9fB__LQRNA",
    "url": "https://www.youtube.com/@KAM777ch"
   },
   {
    "maker": "サミー",
    "channel": "サミーチャンネル",
-   "id": "UCE7P1NwZnxaY2qyOHVkgUcg",
+   "id": "UCNXdQmXp0QqZzAucCAtvrDw",
    "url": "https://www.youtube.com/@SammyCorporation"
   },
   {
@@ -64,7 +64,7 @@
   {
    "maker": "ニューギン",
    "channel": "ニューギンチャンネル",
-   "id": "UCHtVcSYhL28QAdMddWwQkvA",
+   "id": "UCxKotcGd9oH5uyJECN-ZRnw",
    "url": "https://www.youtube.com/@newginchannel"
   },
   {
@@ -130,7 +130,7 @@
   {
    "maker": "大都技研",
    "channel": "株式会社 大都技研",
-   "id": "UCtCXrAWzsV0mF4IVQ6BvEww",
+   "id": "UC30gXYO7WEALxqQlRx1vorQ",
    "url": "https://www.youtube.com/@DaitogikenTV"
   },
   {

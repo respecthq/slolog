@@ -20,13 +20,24 @@ export type MachineSpec = {
   gen?: string;     // 号機区分（アプリの号機チップ）
   machineType?: string; // 実機のタイプ（ノーマル／AT など）。契約識別子 type とは別の項目（監査 F11）
   modelName?: string; // 型式名（検定上の正式名）
-  bonus?: string;   // ボーナス合成確率（メーカー公表）
+  bonus?: string;   // 確率の範囲（メーカー公表）。何の確率かは bonusLabel（無ければボーナス合成確率）
+  bonusLabel?: string; // 2026-12-30〜 bonus が「AT確率」「初当たり確率」などの機種だけに付く
   payout?: string;  // 出玉率＝機械割（メーカー公表）
   memo?: string;    // アプリ側は memo をそのまま機種メモに使う
   source?: string; // 出典URL（トレーサビリティ）
   settei?: Settei; // 2026-10-10〜 設定別の確率（メーカー公表の表だけ・Aタイプの BIG/REG。アプリの設定判別に使う）
   image?: { url: string; credit: string }; // 2026-10-12〜 筐体画像（アプリ内で使ってよいと許諾を得たメーカーだけ。APP_IMAGE_MAKERS）
 };
+
+/**
+ * 機種 md の bonus（確率の範囲）が何の確率か（2026-12-30〜）。機種ページの基本スペックの見出しと、アプリの基本スペックの文に使う。
+ * 書かなければボーナス合成確率（Aタイプ・ボーナストリガー）。AT 機は発表元の言い方が分かれるので、必ず書く（content.config.ts が検査する）
+ */
+export const BONUS_LABELS = ['ボーナス合成確率', 'AT確率', '初当たり確率', 'AT初当たり確率'] as const;
+export type BonusLabel = (typeof BONUS_LABELS)[number];
+export const bonusLabelOf = (d: { bonusLabel?: BonusLabel }): BonusLabel => d.bonusLabel ?? 'ボーナス合成確率';
+/** bonusLabel を必ず書く機種か＝bonus に値がある AT 機（「疑似A+AT」も入る。「A+ART」は入らない） */
+export const needsBonusLabel = (d: { type?: string; bonus?: string }): boolean => !!d.bonus && /AT/.test(d.type ?? '');
 
 /** 設定別の確率（メーカー公表）。denoms[i] は settings[i] の設定の分母（1/273.1 → 273.1） */
 export type Settei = {
@@ -130,12 +141,15 @@ export function toSpec(entry: CollectionEntry<'machines'>): MachineSpec {
   if (d.gen) spec.gen = d.gen;
   if (d.type) spec.machineType = d.type;
   if (d.modelName) spec.modelName = d.modelName;
+  const bonusLabel = bonusLabelOf(d);
   if (d.bonus) spec.bonus = d.bonus;
+  if (d.bonus && bonusLabel !== 'ボーナス合成確率') spec.bonusLabel = bonusLabel;
   if (d.payout) spec.payout = d.payout;
   // 現行アプリは bonus/payout を直接は読まないので、memo に畳んで機種メモへ出す。
   const notes = [
     d.type ? `タイプ ${d.type}` : '',
-    d.bonus ? `ボーナス合成 ${d.bonus}` : '',
+    // 「ボーナス合成 1/…」は前からの書き方のまま（変えると、アプリの全機種の文が変わる）
+    d.bonus ? `${bonusLabel === 'ボーナス合成確率' ? 'ボーナス合成' : bonusLabel} ${d.bonus}` : '',
     d.payout ? `出玉率 ${d.payout}` : '',
     (d.bonus || d.payout) && d.specNote ? d.specNote : '',
     d.bonusPayout ? `ボーナス ${d.bonusPayout}` : '',

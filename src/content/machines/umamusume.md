@@ -8,7 +8,7 @@ released: 2027-01-25
 koyaku: ''
 type: AT
 gen: 'スマスロ'
-modelName: ''
+modelName: 'Lウマ娘プリティーダービーKB'
 source: https://www.kyoraku.co.jp/product_site/2026/l_umamusume/
 newsSource: https://yugi-nippon.com/pachinko-new-machine/post-80387/
 fetched: 2026-12-21
@@ -25,6 +25,10 @@ pv:
   youtube: 'R0YFVyinooA'
   title: '【公式】〈ぱちスロ ウマ娘 プリティーダービー〉プロモーションビデオ【2027年全国導入予定】'
   channel: 'KYORAKU CHANNEL'
+modelNameSource: 'https://www.p-world.co.jp/machine/database/10598'
+kenteiNo: '6S1347'
+updated: '2026-12-31'
+updateNote: '型式名を追加'
 ---
 
 ## メーカーの発表

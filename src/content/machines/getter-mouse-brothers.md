@@ -12,6 +12,7 @@ type: 'ノーマル（ボーナストリガー）'
 gen: 'スマスロ'
 modelName: 'LB／ゲッターマウスCC'
 modelNameSource: https://www.p-world.co.jp/machine/database/10612
+kenteiNo: '5S1652'
 source: https://www.universal-777.com/product/slot/getter_2027/
 newsSource: 'https://web-greenbelt.jp/post-120501/'
 fetched: 2026-11-23

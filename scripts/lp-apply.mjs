@@ -36,6 +36,12 @@ for (const p of props) {
       // 2026-11-16〜 メーカー公式の PV（YouTube）。{youtube, title, channel}
       fm = fm.replace(/^pv:\n(?:[ \t]+.*\n)+/m, '');
       fm = fm.replace(/\n$/, `\npv:\n  youtube: '${v.youtube}'\n  title: ${q(v.title)}\n  channel: ${q(v.channel)}\n`);
+    } else if (k === 'watch') {
+      // 2026-12-28〜 見張り先の URL（watch-sources.mjs が読む・ページには出さない）を足す。今ある URL は残す
+      const cur = fm.match(/^watch:\n((?:[ \t]+-[ \t]+.*\n)+)/m);
+      const have = cur ? [...cur[1].matchAll(/^[ \t]+-[ \t]+['"]?([^'"\s]+)/gm)].map((m) => m[1]) : [];
+      const lines = `watch:\n${[...new Set([...have, ...v])].map((u) => `  - ${u}`).join('\n')}\n`;
+      fm = cur ? fm.replace(cur[0], () => lines) : fm.replace(/\n$/, () => `\n${lines}`);
     } else set(k, v);
   }
   for (const [from, to] of p.body ?? []) { if (!body.includes(from)) { console.error(`✗ ${p.id}：本文に「${from}」が見つかりません`); process.exit(1); } body = body.replace(from, to); }

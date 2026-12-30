@@ -4,7 +4,7 @@ import Editorial from '../../layouts/Editorial.astro';
 import Icon from '../../components/editorial/Icon.astro';
 import SpecRows from '../../components/editorial/SpecRows.astro';
 import PvEmbed from '../../components/editorial/PvEmbed.astro';
-import {toSpec} from '../../lib/spec';
+import {bonusLabelOf,toSpec} from '../../lib/spec';
 import {url} from '../../lib/url';
 export async function getStaticPaths() {
   return (await getCollection('machines',({data})=>!data.draft)).map(m=>({params:{slug:m.id},props:{m}}));
@@ -19,7 +19,7 @@ const specJson=JSON.stringify(spec,null,2);
 const counter=spec.settei?.counter??[];
 const extraCounterRoles=spec.settei?.counter2?.filter(c=>!counter.some(old=>old.kind===c.kind))??[];
 const fmt=(value?:string)=>value?.replaceAll('-','.')||'未定';
-const specs=[['純増',d.junzo],['ボーナス',d.bonusPayout],['ボーナス合成確率',d.bonus],['出玉率',d.payout]];
+const specs=[['純増',d.junzo],['ボーナス',d.bonusPayout],[bonusLabelOf(d),d.bonus],['出玉率',d.payout]];
 // 出典は①メーカー公式 ②スペックのページ（別にあるとき）③業界紙 の順に並べる
 const paper=(u:string)=>/yugitsushin/.test(u)?'遊技通信':/greenbelt/.test(u)?'グリーンべると':/amusement-japan|yugi-nippon/.test(u)?'遊技日本':/prtimes/.test(u)?'PR TIMES':'業界紙';
 const sources=[[d.source,'メーカー公式'],[d.specSource,d.specSource&&/greenbelt|yugitsushin|yugi-nippon|amusement-japan|prtimes/.test(d.specSource)?`業界紙「${paper(d.specSource)}」`:'スペック（メーカー公式）'],[d.newsSource,d.newsSource?`業界紙「${paper(d.newsSource)}」`:'']].filter(([u])=>u) as [string,string][];

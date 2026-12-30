@@ -1,6 +1,6 @@
 ---
 name: Lパチスロ もののがたり
-maker: 'ビスティ'
+maker: SANKYO
 ceiling: ''
 junzo: '約7.0枚/G'
 zone: ''
@@ -26,6 +26,10 @@ pv:
   channel: 'SANKYOFEVERTV（SANKYO公式YouTube）'
 watch:
   - https://p.hisshobon.jp/machine/4870
+  - https://www.p-world.co.jp/machine/database/10615
+kenteiNo: '6S0984'
+updated: '2026-12-31'
+updateNote: 'メーカー欄を直した'
 ---
 
 ## メーカーの発表

@@ -4,7 +4,8 @@ maker: 'コナミアミューズメント'
 ceiling: ''
 junzo: ''
 zone: ''
-bonus: '1/289.4〜1/243.9（初当たり・設定1〜6）'
+bonus: '1/289.4〜1/243.9'
+bonusLabel: '初当たり確率'
 payout: '97.4%〜113.2%'
 released: 2027-03-01
 koyaku: ''
@@ -12,6 +13,7 @@ type: AT
 gen: 'スマスロ'
 modelName: 'L/MH9/KD'
 modelNameSource: https://yugi-nippon.com/pachinko-new-machine/post-82445/
+kenteiNo: '631059'
 source: https://www.konami.com/amusement/psm/slot/magihallo9/
 newsSource: https://web-greenbelt.jp/post-121243/
 fetched: 2026-12-21
@@ -28,6 +30,8 @@ pv:
   youtube: '3NNq23nTbnA'
   title: '【公式】　「マジカルハロウィン９」　ティザーPV'
   channel: 'コナミアミューズメント パチンコ・パチスロch'
+updated: '2026-12-31'
+updateNote: '確率の見出しを直した'
 ---
 
 ## メーカーの発表

@@ -10,6 +10,7 @@ type: ''
 gen: 'スマスロ'
 modelName: 'L／押忍番長番付／PA7'
 modelNameSource: https://web-greenbelt.jp/post-117669/
+kenteiNo: '630532'
 source: https://www.daitogiken.com/contents/product/slot/banchobd/
 fetched: 2026-10-26
 added: 2026-10-26
@@ -22,6 +23,7 @@ image:
 watchKeyword: 番長番付
 watch:
   - https://www.daitogiken.com/contents/product/slot/banchobd/
+  - https://www.p-world.co.jp/machine/database/10595
 updated: '2026-10-26'
 updateNote: 'スペック・天井（メーカー発表）を追加'
 ceilingSource: https://yugi-nippon.com/pachinko-new-machine/post-80753/

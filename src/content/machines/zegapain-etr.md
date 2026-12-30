@@ -21,10 +21,6 @@ watchKeyword: ゼーガペイン
 watch:
   - https://p.hisshobon.jp/machine/4820
   - https://p-gabu.jp/guideworks/machinecontents/detail/7220
-pv:
-  youtube: 'HgCT7SNaTUs'
-  title: '【スマスロゼーガペインETR】 ティザーPV'
-  channel: '山佐 公式YouTube（山佐PR情報局）'
 ceilingCheck:
   urls:
     - https://p-gabu.jp/guideworks/machinecontents/detail/7220
@@ -32,8 +28,13 @@ ceilingCheck:
     - https://www.p-world.co.jp/machine/database/10555
   date: 2026-12-07
   note: 'G数・設定変更後・当たるもの（CZ／成功濃厚の CZ）は 3 か所で一致。CZ 失敗 7 回（設定変更後 5 回）で次の CZ が上位に、はパチガブと P-WORLD に書かれているが恩恵の中身なので書かない。必勝本だけの「ハル決戦敗北後は200G+α」も書かない'
-updated: '2026-12-08'
-updateNote: '天井を追加'
+updated: '2026-12-31'
+updateNote: '公式 PV を本編に入れかえ'
+pv:
+  youtube: 'xp5id8Tdfas'
+  title: '【スマスロゼーガペインETR】プロモーションムービー'
+  channel: '山佐 公式YouTube（山佐PR情報局）'
+kenteiNo: '630536'
 ---
 
 ## メーカーの発表

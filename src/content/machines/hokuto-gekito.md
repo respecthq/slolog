@@ -10,16 +10,24 @@ type: AT
 gen: 'スマスロ'
 modelName: 'L スマスロ北斗の拳AJ ZB'
 modelNameSource: https://www.p-world.co.jp/machine/database/10628
-source: https://www.sammy.co.jp/japanese/news/detail/?id=329
+source: 'https://www.sammy.co.jp/japanese/product/pachislot/sp_hok_ke_gekitoh/'
 specSource: https://yugi-nippon.com/pachinko-new-machine/post-82527/
 newsSource: 'https://web-greenbelt.jp/post-121256/'
 payout: '97.9%〜113.0%'
-fetched: 2026-12-14
+fetched: '2026-12-28'
 added: 2026-12-14
 draft: false
 watchKeyword: 北斗の拳 激闘
 watch:
   - https://www.p-world.co.jp/machine/database/10628
+  - https://www.sammy.co.jp/japanese/news/detail/?id=329
+pv:
+  youtube: 'cM7HpIuwPo8'
+  title: '【公式】「スマスロ 北斗の拳 激闘」ティザームービー'
+  channel: 'サミーチャンネル（サミー公式YouTube）'
+kenteiNo: '631091'
+updated: '2026-12-31'
+updateNote: '公式 PV を追加'
 ---
 
 ## メーカーの発表
@@ -47,6 +55,6 @@ watch:
 - ベース：約32.7G（50枚あたり）
 - AT 純増：約4.0枚/G
 
-メーカーが発表した値です（業界紙「遊技日本」の発表記事と「グリーンべると」による）。
+メーカーが発表した値です（サミーの機種サイトと、業界紙「遊技日本」「グリーンべると」による）。
 
 <!-- spec:end -->

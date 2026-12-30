@@ -11,12 +11,16 @@ type: 'ノーマル（ボーナストリガー）'
 gen: 'スマスロ'
 modelName: 'LBシスクエCD'
 modelNameSource: https://yugi-nippon.com/pachinko-new-machine/post-82498/
+kenteiNo: '6S1319'
 source: https://www.youtube.com/watch?v=OgrdCBSwbJ4
 newsSource: https://web-greenbelt.jp/post-121263/
 fetched: 2026-12-21
 added: 2026-12-21
 draft: false
 watchKeyword: シスタークエスト
+watch:
+  - https://p.hisshobon.jp/machine/4894
+  - https://www.p-world.co.jp/machine/database/10644
 counter: # 機種専用の小役カウンタ（設定判別）：unchecked 未確認／none 対象外／bonus BIG・REGだけ／detail 小役も数える
   status: unchecked
   date: 2026-12-21

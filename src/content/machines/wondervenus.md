@@ -22,6 +22,7 @@ newsSource: https://web-greenbelt.jp/post-120049/
 watchKeyword: ワンダーヴィーナス
 watch:
   - https://p.hisshobon.jp/machine/4866
+  - https://www.p-world.co.jp/machine/database/10604
 image:
   src: images/machines/wondervenus-kyoutai.png
   alt: ワンダーヴィーナス の筐体
@@ -34,14 +35,19 @@ counter: # 機種専用の小役カウンタ（設定判別）：unchecked 未�
   status: unchecked
   date: 2026-11-09
   note: '北電子が設定別の WV・BB・CB を公表。導入前で判別ツールはまだ確かめられないので、ツールが出たら判断する'
-updated: '2026-12-08'
-updateNote: '導入日が 2月8日 に決まった'
+updated: '2026-12-31'
+updateNote: '公式 PV を追加'
+pv:
+  youtube: 'xS_-6i5Onys'
+  title: 'ワンダーヴィーナス プロモーションムービー'
+  channel: '北電子 公式YouTube'
+kenteiNo: '6S1207'
 ---
 
 ## メーカーの発表
 
 - 発表：北電子（2026年11月9日）
-- 導入開始：2027年2月8日（業界紙「遊技日本」「グリーンべると」の新台スケジュールによる）
+- 導入開始：2027年2月8日
 - タイプ：BT 機（北電子の BT 搭載機 第2弾）
 - ゲーム性：通常時はワンダーヴィーナス（WV）・BB・CB の3種類のボーナスを抽選し、告知ランプの点灯で当選を知らせる。WV に当選すると、BT「ブーストタイム」への突入が濃厚
 - ブーストタイム：1G で決着する継続ジャッジ。「狙え！」で中リールに3連図柄を目押しして止めるとラップボーナス（LB）へ進み、LB の後は再びブーストタイムに戻る。ループ率は約70%で、エンドボーナス（EB）で終了

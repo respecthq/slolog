@@ -16,6 +16,22 @@
 
 いずれも `source` に**そのページのURL**を入れ、`fetched` に取得日を入れる。URLの死活は `node scripts/check-sources.mjs` で確認する。
 
+### 探す順番（2026-12-30〜）
+
+1. メーカーの**機種ページ**
+2. メーカーの**会社サイトのニュース**（「発売のお知らせ」）。機種ページと別のサイトにあることがある
+3. 公式 YouTube の PV（1 と 2 が無いときだけ。出たら入れかえる）
+
+製品一覧だけを見て「公式はまだ無い」と決めない。シャカラッシュ（リリースは会社サイトにあった）と、デジスロ（機種ページがあった）を見落とした。
+
+| メーカー | 機種ページ | ニュース |
+|---|---|---|
+| ユニバーサル（マルホン・コナミの総販売も） | `universal-777.com/product/slot/` | `universal-777.co.jp/news/` |
+| ベルコ | `s-bellco.co.jp/products/` | `s-bellco.co.jp/news/` |
+| マルホン | `maruhon-kogyo.co.jp/product/s-2026` | `maruhon-kogyo.co.jp/archive` |
+| 岡崎産業 | `okazakisangyo.com/machine/` | |
+| カルミナ | `carmina-gaming.co.jp/product/` | `carmina-gaming.co.jp/news/` |
+
 ## 使えない
 
 - 攻略・解析メディア（必勝本・ぱちタウン・各解析サイト）。天井などの数値は「編集部調べ」＝各メディアの成果物であって、メーカー公表事実ではない

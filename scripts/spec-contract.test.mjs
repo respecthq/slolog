@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { parseFrontmatter } from '@astrojs/markdown-remark';
 import { counterRolesSchema, counterRolesV2Schema, counterV2Schema } from '../src/lib/counter-schema.ts';
-import { toSpec } from '../src/lib/spec.ts';
+import { BONUS_LABELS, bonusLabelOf, needsBonusLabel, toSpec } from '../src/lib/spec.ts';
 import { counterFrontmatterLines } from './counter-frontmatter.mjs';
 
 const entry = (data = {}) => ({
@@ -28,6 +28,39 @@ test('天井数値は従来どおり配信せず、false は天井ありの保�
   assert.equal(spec.noCeiling, false);
   assert.equal(spec.type, 'slolog.machine');
   assert.equal(spec.v, 1);
+});
+
+test('bonus の見出し：書かなければ今までどおり「ボーナス合成」', () => {
+  const spec = toSpec(entry({ type: 'ノーマル', bonus: '1/163.8〜1/114.6', payout: '97.0%〜109.4%' }));
+  assert.equal(spec.memo, 'タイプ ノーマル ／ ボーナス合成 1/163.8〜1/114.6 ／ 出玉率 97.0%〜109.4%');
+  assert.equal('bonusLabel' in spec, false);
+  // 名前を書いても、ボーナス合成確率なら同じ文（アプリの文を変えない）
+  assert.deepEqual(toSpec(entry({ type: 'ノーマル', bonus: '1/163.8〜1/114.6', payout: '97.0%〜109.4%', bonusLabel: 'ボーナス合成確率' })), spec);
+});
+
+test('AT 機の確率は、発表元の名前（AT確率・初当たり確率）で出す', () => {
+  for (const bonusLabel of BONUS_LABELS.filter((l) => l !== 'ボーナス合成確率')) {
+    const spec = toSpec(entry({ type: 'AT', bonus: '1/309.6〜1/229.9', bonusLabel }));
+    assert.equal(spec.memo, `タイプ AT ／ ${bonusLabel} 1/309.6〜1/229.9`);
+    assert.equal(spec.bonusLabel, bonusLabel);
+  }
+  // 値が無ければ、名前だけを出さない
+  assert.equal(toSpec(entry({ type: 'AT', bonusLabel: 'AT確率' })).memo, 'タイプ AT');
+});
+
+test('bonus に値がある AT 機は、何の確率かが必ず書いてある', () => {
+  assert.equal(needsBonusLabel({ type: 'AT', bonus: '1/300' }), true);
+  assert.equal(needsBonusLabel({ type: '疑似A+AT', bonus: '1/249.6' }), true);
+  assert.equal(needsBonusLabel({ type: 'A+ART', bonus: '1/169.8' }), false);
+  assert.equal(needsBonusLabel({ type: 'ノーマル（ボーナストリガー）', bonus: '1/163.8' }), false);
+  assert.equal(needsBonusLabel({ type: 'AT', bonus: '' }), false);
+  const dir = new URL('../src/content/machines/', import.meta.url);
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.md') && !x.startsWith('_'))) {
+    const { data } = readMachine(f.replace(/\.md$/, ''));
+    if (needsBonusLabel(data)) assert.ok(BONUS_LABELS.includes(data.bonusLabel), `${f}：bonusLabel が無い`);
+    assert.doesNotMatch(String(data.bonus ?? ''), /AT|初当|確率|合成|合算/, f);
+    assert.ok(BONUS_LABELS.includes(bonusLabelOf(data)), f);
+  }
 });
 
 const readMachine = (slug) => {
